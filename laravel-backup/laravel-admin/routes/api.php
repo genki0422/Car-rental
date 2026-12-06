@@ -22,7 +22,7 @@ use Illuminate\Http\Request;
 Route::get('reportSample/getCountsRecordsExport', 'ReportsController@getCountsRecordsExport');
 Route::post('login', 'Auth\LoginController@login');
 Route::get('cars', 'CarsController@getCars');
-//Route::group(['middleware' => 'jwt.auth'], function($router){
+Route::group(['middleware' => 'jwt.auth'], function($router){
 	#######################
 	##### CREATE USER #####
 	#######################
@@ -135,4 +135,4 @@ Route::get('cars', 'CarsController@getCars');
 		Route::delete('delete_note_user/{request_id}', 'NoteController@deleteUserNote');
 		Route::delete('delete_note_user/{request_id}', 'NoteController@deleteTripNote');
     //});
-//});
+});
